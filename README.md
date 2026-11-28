@@ -71,4 +71,4 @@ File: `cosmetics_store_estimated_sales_Nov2025_Oct2026.csv`
 
 **Akolawole Ijituyi** — aspiring data analyst.
 Completed the Udemy course *Data Analysis for Beginners* (November 2026).
-LinkedIn: _add your LinkedIn link here_
+LinkedIn: www.linkedin.com/in/akolawole-ijituyi-571158321
